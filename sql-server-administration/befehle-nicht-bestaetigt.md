@@ -15,3 +15,5 @@ Prüfliste für den ersten Durchlauf in den Hyper-V-VMs: Befund und Datum eintra
 | 08 | `wartezeiten.py` (erfundene Daten); `sys.dm_os_wait_stats`, `sys.dm_exec_requests` | L (Modell); T-SQL – | Abfragen auf `sql01` prüfen |
 | 09 | `verfuegbarkeit.py` | L (Python-Modell) | Verfahren in der Dokumentation prüfen |
 | 10 | `sicherheit_pruefen.py`; `ALTER LOGIN sa DISABLE` | L (Modell); T-SQL – | auf `sql01` ausführen |
+
+**Nachtrag 18.12.2026:** Alle Modulskripte wurden im Cloud-Container (Ubuntu 24.04) erneut ausgeführt; die Ausgaben entsprachen `beispiele/` ohne Abweichung. Nicht ausgeführt: SQL Server, SSMS, T-SQL (alle `beispiel_*.sql`), Hyper-V-Labor, Planungs- und Schreibaufgaben. Die Edition-Grenzen in Modul 1 stammen nur teilweise aus Microsoft Learn (Abruf 20.11.2026; Ausgabe meldet „Grenzen nicht gelesen“) und wurden am 18.12.2026 nicht erneut geprüft.
