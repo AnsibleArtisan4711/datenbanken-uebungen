@@ -42,6 +42,12 @@ Die Datenbank `firma` (Eigentümer `labuser`) enthält ab Modul 3 die Tabellen `
 
 Wer ein Modul überspringt, stellt den Zustand mit den Skripten und den Befehlen der Musterlösungen her.
 
+## Weitere Dateien
+
+- [werkzeuge-einrichten.md](werkzeuge-einrichten.md): Ausstattung für das Datenbanklabor.
+- [befehle-nicht-bestaetigt.md](befehle-nicht-bestaetigt.md) und [lehrplan-korrekturen.md](lehrplan-korrekturen.md).
+- Seit dem 18.12.2026 hat jedes Modul „Hintergrund“ und „Schritt für Schritt“ (CLI mit `psql`, GUI mit DBeaver als nicht bestätigter Weg).
+
 ## Aufbau eines Moduls
 
 Ordner `NN-kurzname/` mit `README.md`, der Übung `NN.1-….md` (Lernziele, Voraussetzungen, Grundbegriffe, Aufgaben, Hinweise, Kontrollfragen, einklappbare Musterlösung, Erweiterungen, Quellen), ggf. Skripten und Material und einem Ordner `beispiele/` mit Ausgaben der Testumgebung. Das Hilfsskript [`testlabor30.sh`](testlabor30.sh) baut `db-server` und `db-client` ohne Hyper-V in zwei Netzwerk-Namespaces nach; es ist nicht Teil des Lehrplans.

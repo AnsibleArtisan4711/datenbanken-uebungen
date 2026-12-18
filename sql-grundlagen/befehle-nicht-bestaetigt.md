@@ -22,3 +22,5 @@ Prüfliste für den ersten Durchlauf in den Hyper-V-VMs: Befund und Datum eintra
 | 11 | `BEGIN`/`COMMIT`/`ROLLBACK`, Sicherung, `OVERRIDING SYSTEM VALUE`, Sperren und Deadlock mit drei `psql`-Sitzungen | L (Zeiten per `pg_sleep` gesteuert) | mit zwei Editor-Tabs in DBeaver prüfen |
 | 12 | `pg_dump` (Plain und `-Fc`), `pg_restore -l`/`-d`, `createdb`, `dropdb`, Log-Zeilen, `pg_hba.conf`-Fehler | L (16.15) | auf Debian 12 wiederholen |
 | 12 | `/var/log/postgresql/postgresql-15-main.log`, `systemctl reload postgresql`, Benutzer `labadmin` mit `sudo` | – | auf Debian 12 prüfen |
+
+**Nachtrag 18.12.2026:** Die SQL-Teile der Module 3 bis 10 wurden in einem frischen PostgreSQL 16.15 mit `de_AT.UTF-8` neu ausgeführt und stimmen mit `beispiele/` überein (Abweichungen nur bei Eigentümer, Zeiten und Plänen). Sperre, Deadlock, `pg_dump`, `pg_restore` und der Restore-Fehlertest (17 Fehler bei Restore in die bestehende Datenbank) liefen mit gleichem Ergebnis. Weiterhin nicht ausgeführt: Hyper-V, Debian 12 mit PostgreSQL 15, `systemctl`, DBeaver und alle GUI-Angaben.
