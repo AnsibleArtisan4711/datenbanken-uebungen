@@ -13,3 +13,7 @@ Prüfliste für den ersten Durchlauf in den Hyper-V-VMs: Befund und Datum eintra
 | 06 | `CONFIG SET requirepass`, `ACL SETUSER`, `--user`, `--pass` | L | auf `redis01` wiederholen; TLS nicht ausgeführt |
 | 07 | Python-Modell eines Dokumentenspeichers; `mongodb_beispiel.txt` | Modell: L; MongoDB: nicht ausgeführt | mit MongoDB ausführen; Syntax mit der Dokumentation prüfen |
 | 08 | `MULTI`/`EXEC`, `SUBSCRIBE`/`PUBLISH`, `CONFIG SET maxmemory`, `maxmemory-policy`, `SLOWLOG` | L | auf `redis01` wiederholen; Sentinel und Cluster nicht ausgeführt |
+
+**Nachtrag 18.12.2026:** Alle acht Skripte der Reihe (`run_all.sh`) wurden im Cloud-Container (Ubuntu 24.04, Redis 7.0.15) erneut ausgeführt. Die Ausgaben stimmten mit `beispiele/` überein; abweichend war die Reihenfolge der Befehle in der ACL-Ausgabe (Modul 6, `acl getuser`) und einmal die Replikation in Modul 5 (Skript wartet nur 0,3 s, am Replikat erschien `(nil)`; vier Wiederholungen lieferten wieder `"offen"`).
+
+Nicht ausgeführt: MongoDB und die Befehle aus `mongodb_beispiel.txt`, Sentinel, Cluster, TLS, Hyper-V und die VMs, `systemctl`, `SET … KEEPTTL` (Fachwissen), der Vorteil von `SCAN` gegenüber `KEYS` bei großen Datenmengen (nicht gemessen), eigene Lösung des Abschlussprojekts.
