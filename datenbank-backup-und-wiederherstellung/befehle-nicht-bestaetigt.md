@@ -13,3 +13,7 @@ Prüfliste für den ersten Durchlauf in den Hyper-V-VMs: Befund und Datum eintra
 | 06 | `flock`, Rückgabecodes, `.tmp` und Umbenennen, `sha256sum -c`; `cron`-Zeile | L; `cron`: Text | auf `db01` wiederholen; `cron` im Labor einrichten |
 | 07 | 3-2-1-Prüfung (Python), `chmod 444` | Modell; Offsite und Objektsperre: nicht ausgeführt | mit einem echten Offsite-Ziel prüfen |
 | 08 | Sicherung, `INSERT`, `DROP DATABASE`, `pg_restore`, Zeitmessung | L | auf `db01` wiederholen |
+
+**Nachtrag 18.12.2026:** Alle acht Skripte der Reihe (`run_all.sh`) wurden im Cloud-Container (Ubuntu 24.04, PostgreSQL 16.15, MariaDB 10.11.14, SQLite 3.45.1, age 1.1.1) erneut ausgeführt; die Ausgaben stimmten zeilengleich mit `beispiele/` überein. Die Aufbewahrungsrechnung aus Modul 5 (11 von 120) wurde zusätzlich mit einer eigenen Nachrechnung bestätigt.
+
+Nicht ausgeführt: Hyper-V, `cron`, Offsite-Speicher und Objektsperre, E-Mail-Benachrichtigung, rechtliche Aufbewahrungsfristen.
