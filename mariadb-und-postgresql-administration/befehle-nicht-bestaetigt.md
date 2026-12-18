@@ -15,3 +15,7 @@ Prüfliste für den ersten Durchlauf in den Hyper-V-VMs: Befund und Datum eintra
 | 08 | `replikation_modell.py`; `CHANGE MASTER TO ... MASTER_USE_GTID`, `SHOW SLAVE STATUS`, `pg_basebackup -R -C -S`, `pg_stat_replication`, `pg_promote()` | L (zwei Instanzen auf einem Rechner) | auf `db01` und `db02` über das Netz einrichten |
 | 09 | `update_planer.py`; `mariadb-upgrade`; `pg_dump -C`, `pg_dumpall --globals-only` | L (nur eine Version je Produkt); `pg_upgrade` – | echten Versionssprung auf einer Kopie testen |
 | 10 | `SHOW GLOBAL STATUS`, `information_schema.processlist`, `pg_stat_activity`, `pg_blocking_pids`; `check_datenbank.py` | L (Container); Überwachungssystem – | Plugin in ein Überwachungssystem einbinden |
+
+**Nachtrag 18.12.2026:** Alle Skripte der Module 1 bis 10 wurden im Cloud-Container (Ubuntu 24.04, MariaDB 10.11.14, PostgreSQL 16.15) erneut ausgeführt; Pläne, Meldungen und Zeilenzahlen stimmten mit `beispiele/` überein. Abweichungen sind Laufwerte: Zeilenschätzung `table_rows` 59388 statt 57867, `Query_time` 0,0149 statt 0,0211 s, InnoDB-Zähler (Trefferquote 99,42 statt 99,36 %), `pg_stat_statements` mit `hat_zeit = f`. Die Korrekturen der Beispielkonfigurationen (Modul 2) wurden mit `konfig_pruefen.py` geprüft (Rückgabecode 0).
+
+Nicht ausgeführt: Hyper-V, `systemctl`, `journalctl`, Paketinstallation auf `db01`, `pg_upgrade`, ein Update zwischen Versionen, `pg_rewind`, Icinga und Prometheus, die Behebungsbefehle (`ALTER USER`, `REVOKE`, `ALTER ROLE`), Rollenkonzept-`GRANT`s, Dokumentationsvergleiche.
